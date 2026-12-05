@@ -16,3 +16,6 @@ __pycache__/
 .venv/
 .DS_Store
 *.log
+
+# AEE individual research library and local-only workspace (all contents; no exceptions)
+.aee-private/

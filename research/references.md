@@ -1,6 +1,6 @@
 # Source index
 
-39 seed records checked at abstract or official-document level on 2026-12-05. Full-text extraction and replication are pending. The JSONL registry preserves limitations and exact source identifiers.
+43 seed records checked at abstract or official-document level on 2026-12-05. Full-text extraction and replication are pending. The JSONL registry preserves limitations and exact source identifiers.
 
 | ID | Source | Version/status | Topics |
 |---|---|---|---|
@@ -43,3 +43,7 @@
 | D009 | [Anthropic Agent Skills catalog](https://github.com/anthropics/skills) | rolling | AEE-11 |
 | D010 | [OpenAI Codex Skills catalog](https://github.com/openai/skills) | rolling | AEE-11 |
 | D011 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | rolling | AEE-10 |
+| D012 | [Git gitignore](https://git-scm.com/docs/gitignore) | rolling; checked 2026-12-05 | AEE-14, AEE-13 |
+| D013 | [Git check-ignore](https://git-scm.com/docs/git-check-ignore.html) | rolling; checked 2026-12-05 | AEE-14 |
+| D014 | [OpenTelemetry Traces](https://opentelemetry.io/docs/concepts/signals/traces/) | rolling; checked 2026-12-05 | AEE-15 |
+| D015 | [OpenTelemetry Handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/) | rolling; checked 2026-12-05 | AEE-14, AEE-15 |

@@ -1,6 +1,6 @@
 # Agent Efficiency Engineering (AEE)
 
-**Status:** v0.2.0-draft | Research planning / no benchmark results yet | 2026-12-05
+**Status:** v0.3.0-draft | Research planning / no benchmark results yet | 2026-12-05
 
 AEE is an independent empirical research program on the end-to-end efficiency and reliability of LLM agents, including hosted and local models, skills, tools, interoperable agents and multimodal production pipelines. It integrates established research; it does not claim to invent a new academic field.
 
@@ -12,8 +12,10 @@ AEE is an independent empirical research program on the end-to-end efficiency an
 - Evaluate end-to-end game, image, music/song, audio, video and 3D asset creation, including retries, integration, provenance and human evaluation.
 - Publish reproducible evidence, negative results, explicit limitations and references. No speculative savings presented as measurements.
 
+- Measure monitoring, regression evaluation and research-cycle overhead against avoided work; preserve private local research data and publish only approved evidence.
+
 ## Research areas
-AEE-01 Token Economics; AEE-02 Context Engineering; AEE-03 Agent Communication; AEE-04 Orchestration; AEE-05 Cognitive Routing; AEE-06 Verification; AEE-07 Hybrid Computing; AEE-08 Human Interaction; AEE-09 Complexity Governance; AEE-10 Agent Interoperability; AEE-11 Capability Engineering; AEE-12 Multimodal Asset Engineering; AEE-13 Knowledge & Asset Reuse; AEE-14 Security & Reliability.
+AEE-01 Token Economics; AEE-02 Context Engineering; AEE-03 Agent Communication; AEE-04 Orchestration; AEE-05 Cognitive Routing; AEE-06 Verification; AEE-07 Hybrid Computing; AEE-08 Human Interaction; AEE-09 Complexity Governance; AEE-10 Agent Interoperability; AEE-11 Capability Engineering; AEE-12 Multimodal Asset Engineering; AEE-13 Knowledge & Asset Reuse; AEE-14 Security & Reliability; AEE-15 Observability & Causal Analysis; AEE-16 Continuous Evaluation & Evolution.
 
 ## Getting started
 Read [AGENTS.md](AGENTS.md), [charter](research/charter.md), [methodology](research/methodology.md), [hypotheses](research/hypotheses.md), [evidence policy](research/evidence-policy.md), [source registry](research/references.jsonl), [capability/use-case catalog](research/capabilities.jsonl), and [round 001 kickoff](prompts/round-001.md).
@@ -72,3 +74,10 @@ No secrets, authentication files, raw private transcripts, third-party proprieta
 - [Anthropic Skills](https://github.com/anthropics/skills), [OpenAI Skills](https://github.com/openai/skills), [MCP reference servers](https://github.com/modelcontextprotocol/servers), [OpenTelemetry GenAI conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/).
 - Media tool candidates: [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [Diffusers](https://github.com/huggingface/diffusers), [Aseprite](https://github.com/aseprite/aseprite), [Godot](https://docs.godotengine.org/en/stable/), [FFmpeg](https://ffmpeg.org/documentation.html), [AudioCraft](https://github.com/facebookresearch/audiocraft). These are candidate components, not verified deployments or endorsements.
 - [Human-readable source index](research/references.md), [hypothesis registry](research/hypotheses.jsonl), [data dictionary and review policy](research/evidence-policy.md), [proposed pilot](experiments/manifests/pilot-plan.json).
+
+## Continuous evaluation and individual research library
+- [Research pipeline](research/pipeline.md), [observability](research/observability.md), [execution timeline](research/timeline.md), [regression](research/regression.md), [result lifecycle](research/lifecycle.md), [stop policy](research/policies/stop-policy.md).
+- [Private research library](research/private-data.md): initialize an individual local data root outside Git (recommended) or ignored .aee-private/ per worktree. Do not upload raw data or send it to hosted models/MCP without explicit authorization; Git ignore is not a security boundary.
+- [Local event schema](experiments/schemas/event.schema.json), [synthetic timeline fixture](experiments/fixtures/synthetic/timeline.jsonl), [adversarial review](research/reviews/v0.3-adversarial.md).
+- New proposals H29–H39 cover watcher overhead, causal timeline, regression selection, drift, rollback, stop detection, failure reuse, net research efficiency, private retrieval, publication leakage, and shared/private evaluation. See the hypothesis registry. No AEE measurement or automated watcher is claimed.
+- Primary design references: [Git gitignore](https://git-scm.com/docs/gitignore), [Git check-ignore](https://git-scm.com/docs/git-check-ignore.html), [OpenTelemetry Traces](https://opentelemetry.io/docs/concepts/signals/traces/), [OpenTelemetry sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/). These are official guidance, not evidence of implemented security or efficiency. Full registry remains the source of reference status.
