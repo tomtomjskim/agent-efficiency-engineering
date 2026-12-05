@@ -1,0 +1,18 @@
+# Private/raw local artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.auth/
+.local/
+.private/
+runs/
+artifacts/raw/
+research/private/
+experiments/hidden/
+__pycache__/
+.venv/
+.DS_Store
+*.log

@@ -65,3 +65,10 @@ These are abstract-level or official-documentation references checked on 2026-12
 
 ## Public research boundary
 No secrets, authentication files, raw private transcripts, third-party proprietary source or media, or hidden evaluator answers in Git. Reference licenses and model terms must be checked before copying or running materials. License selection for this repository is pending owner decision. Public visibility is not itself a license. No model ranking, cost-saving result or security assurance is claimed at this stage.
+
+### Additional references and structured data
+- Debenedetti et al., [AgentDojo](https://arxiv.org/abs/2406.13352) (2024): controlled tool-use security evaluation.
+- Chen et al., [AgentSlimming](https://aclanthology.org/2026.acl-long.1387/) (ACL 2026): workflow compression under quality gates.
+- [Anthropic Skills](https://github.com/anthropics/skills), [OpenAI Skills](https://github.com/openai/skills), [MCP reference servers](https://github.com/modelcontextprotocol/servers), [OpenTelemetry GenAI conventions](https://opentelemetry.io/docs/specs/semconv/gen-ai/).
+- Media tool candidates: [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [Diffusers](https://github.com/huggingface/diffusers), [Aseprite](https://github.com/aseprite/aseprite), [Godot](https://docs.godotengine.org/en/stable/), [FFmpeg](https://ffmpeg.org/documentation.html), [AudioCraft](https://github.com/facebookresearch/audiocraft). These are candidate components, not verified deployments or endorsements.
+- [Human-readable source index](research/references.md), [hypothesis registry](research/hypotheses.jsonl), [data dictionary and review policy](research/evidence-policy.md), [proposed pilot](experiments/manifests/pilot-plan.json).

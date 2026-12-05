@@ -1,0 +1,30 @@
+{
+  "status": "proposed_not_authorized_not_run",
+  "phase": "P2_after_P0_P1_gates",
+  "arms": [
+    "E01",
+    "E02",
+    "E03",
+    "E04"
+  ],
+  "task_candidates": [
+    "single small edit",
+    "multi-file defect",
+    "core module regression",
+    "deterministic data transform",
+    "fixed-source research",
+    "dependency-aware tool task"
+  ],
+  "planned_repeats_per_arm_task": 1,
+  "planned_runs": 24,
+  "model_versions": null,
+  "fixture_commits": null,
+  "budget": null,
+  "quality_thresholds": null,
+  "primary_metrics": [
+    "acceptance_rate",
+    "resource_per_accepted_task",
+    "wall_time"
+  ],
+  "note": "Pilot validates measurement feasibility, not model superiority. Freeze actual fixtures/budgets before run; creative and local/MCP ablations are separately proposed."
+}
